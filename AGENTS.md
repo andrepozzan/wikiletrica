@@ -215,6 +215,12 @@ sidebar_position: 1
 ---
 ```
 
+- Ao adicionar uma nova lista, resolucao ou outro conteudo Markdown em uma
+  disciplina, inclua frontmatter YAML com `title` descritivo para exibir o
+  titulo correto no site.
+- Adicione links relativos para o novo conteudo na pagina `index.md` da
+  disciplina e na pagina existente de listas ou materiais, quando houver.
+  Confira se os links apontam para os arquivos corretos e aparecem na navegacao.
 - Use caminhos relativos ou URLs existentes do projeto com cuidado.
 - Para imagens, prefira `static/anexos/` ou `static/img/`.
 - Para PDFs, use os caminhos ja adotados no projeto.
