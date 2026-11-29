@@ -13,7 +13,7 @@ tags:
 **Semestre:** 6º Semestre  
 **Carga horária:** 60 h  
 **Departamento:** Engenharia Elétrica - UFPR  
-**Materiais de Apoio:** [Listas Resolvidas](Listas%20Resolvidas.md)
+**Materiais de Apoio:** [Listas Resolvidas](Listas%20Resolvidas.md) · [Lista 3 — Amostragem, Quantização e PCM](./lista_3_amostragem_quantizacao_pcm_banda_base_e_formulario.md) · [Lista 4 — Modulação Digital](./lista_4_sistemas_de_modulacao_digital_e_formulario.md)
 
 ---
 
